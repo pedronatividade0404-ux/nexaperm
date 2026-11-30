@@ -1,0 +1,6 @@
+curl.exe -X POST "https://nexacchk-one.vercel.app/api/admin/add-balance" -H "Authorization: Bearer P808409p10" -H "Content-Type: application/json" -d '{\"username\": \"dark_souls769\", \"amountCents\": 50000}'
+
+
+
+
+curl -X POST 'https://console.chkr.cc/card' \ -H 'X-API-Key: ak_a1e767fafa2898d8b75e0cd72630ccd9cd37f4327bdc9ea4a12b064ab193e2b6' \ -H 'Content-Type: application/json' \ --data '{ "data": "4242424242424242|12|2025|123" }'
